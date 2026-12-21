@@ -24,4 +24,4 @@ Total score out of 5:
 ## How to run
 
 ```bash
-python password_checker.py
+python password_strength_checker.py
